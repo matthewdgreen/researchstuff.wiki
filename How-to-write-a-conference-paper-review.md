@@ -2,7 +2,7 @@ This page gives some notes and thoughts on how to write a good conference (sub)r
 
 My first piece of advice is: go read someone else's article on this -- there are many and all are much better than these quick notes. That said, here's a quick overview of the process that I will try to update and improve over time.
 
-**Step 0: Read the paper carefully.** Maybe this seems obvious, but doing this right isn't so easy. Everyone does this differently, but my specific technique is as follows: first, I alway _leave the abstract for last_. I feel that reading an abstract is like reading the Cliff's Notes version of a book before reading the actual text. A paper should stand on its own without telegraphing its contributions in the abstract.
+**Step 0: Read the paper carefully.** Maybe this seems obvious, but doing this right isn't so easy. Everyone does this differently, but my specific technique is as follows: first, I always _leave the abstract for last_. I feel that reading an abstract is like reading the Cliff's Notes version of a book before reading the actual text. A paper should stand on its own without telegraphing its contributions in the abstract.
 
 Next focus on the introduction. Did you come away with a clear idea of what the contributions are? Do you intuitively understand the techniques that are going to be presented in later technical sections of the paper? If you don't, that's a problem. You should include it in your review. This would be a good time to write a summary (paragraph) of the paper. (If it turns out that your summary at this stage does not match the actual body of the paper, that will probably be helpful in the rest of your review.)
 
