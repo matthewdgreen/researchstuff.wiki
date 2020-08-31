@@ -1,4 +1,3 @@
-Welcome to the researchstuff wiki!
 This page gives some notes and thoughts on how to write a good conference (sub)review.
 
 My first piece of advice is: go read someone else's article on this -- there are many and all are much better than these quick notes. That said, here's a quick overview of the process that I will try to update and improve over time.
@@ -16,6 +15,12 @@ Next, work through the technical portions of the paper. Are all the necessary in
 **Step 2: Give your overall impression of the paper.** This is the most important portion of your review. It should ideally come immediately after the summary, and it should clearly indicate whether you think this is a valuable paper that should be accepted, or something that needs work and/or doesn't fit the conference. Nobody should finish reading this paragraph without a clear idea of where you stand on this paper's acceptance. You don't need to support all of your opinions in this paragraph (the support can go further down in the review). This is your thesis statement.
 
 Also, I hope it goes without saying: _be nice_. If the paper isn't a fit, say so. If the paper is crummy, say that -- but in a polite way. You're speaking mainly to the conference PC and other reviewers here, but you are *also* speaking to the authors. Things that aren't ok to say: "I completely broke this idea", "the paper is terrible", "the ideas aren't that interesting". Try to be constructive because -- remember -- someone loves this paper the way you love your papers. 
+
+Also, two places where I find reviewers really fall down:
+
+_Obviousness_: Statements like 'this idea is obvious' can be really damaging. Many of the most fundamental ideas in science are "obvious" once someone else has carefully explained them to you. In fact, the better the authors were at explaining their very elegant idea, the more likely you are to punish them for how blindingly obviousness it was, in retrospect. If you believe an idea is truly obvious, then you need to justify it. Surely you'll be able to find previous references to this obvious idea in the literature. If you can't find those, then you need to explain why the idea is so obvious that nobody in the history of science has ever written it down. Take this seriously.
+
+_Excitement_: It's very easy to say "this idea doesn't excite me" as a shorthand for whatever ineffable research quality a paper lacks. This is actually a valid intuition, and you're not necessarily wrong to say this. But you should be more precise in what you mean. Lots of very important research does not excite people, and this research shouldn't be uniformly rejected. Instead, if you think the idea falls down in some way, you need to be very specific about how it's not appropriate for this audience, or how it could be improved. 
 
 **Step 3: Strengths and weaknesses**. This varies from conference to conference, but many systems reviewers opt for a list of strengths and weaknesses. These should be meaningful technical comments on the paper's contribution, but "this paper is well written" (or vice versa) are also valid comments if you think that they apply.
 
