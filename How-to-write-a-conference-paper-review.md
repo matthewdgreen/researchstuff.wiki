@@ -32,4 +32,6 @@ _Excitement_: It's very easy to say "this idea doesn't excite me" as a shorthand
 
 _A note on related work._ Some reviewers use the review process as a way to force authors to cite their otherwise-unrelated work. Other reviewers will actually **reject** a paper because it's missing some key citation. I think both represent extremely bad behavior. You can absolutely ask reviewers to cite important related work, even your own (with appropriate anonymization), but there are very few situations where this is grounds for rejection. Probably the only exception is when there are directly comparable works that overlap with the research, and the lack of comparison makes the result weaker. (And even there, you should be careful about citations to _concurrent_ vs. past work.)
 
+_Words should match your numeric score._ Most conferences use some kind of numeric score(s) as well as a textual review. The two should match. While I urge you to be polite and nice in writing your review, don't be so polite that your authors are left scratching their heads in confusion when you give them a 1 out of a 5-point scale. Don't write "this paper is so well written" and then give them a "2" on readability. 
+
 This overview barely scratches the surface of what you need to do for a good conference review, but at least it should be helpful in getting the format and structure right.
